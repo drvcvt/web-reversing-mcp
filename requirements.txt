@@ -1,0 +1,7 @@
+fastmcp>=2.0.0
+httpx[http2]
+beautifulsoup4
+python-whois
+python-dotenv
+jsbeautifier
+playwright
